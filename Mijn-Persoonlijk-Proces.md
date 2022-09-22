@@ -1,0 +1,1 @@
+Mijn persoonlijk proces tijdens deze opdracht.
