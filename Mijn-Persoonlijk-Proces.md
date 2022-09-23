@@ -1,17 +1,19 @@
 # Mijn persoonlijk proces binnen het project.
 ## Wat heb ik gedaan?
 
+Eerst ging ik en mijn teamleden brainstormen over hoe de pagina of de website eruit moet zien, toen heeft joella gekomen met het idee een magic box gekomen waar je erop klikt en random visitekaartje krijgt. Later kwam het idee van 'mariokaart'! Opeens heeft wesley een groote deel gemaakt van het website. <br>
 Ik heb bijna alleen de button's gelinkt met andere html pagina's.
+Ik heb een homepagina gemaakt maar helaas hebben wij besloten om een andere design te maken.
 
-## Wat heb ik geleerd? En wat waren mijn leerdoelen?
+## Wat heb ik geleerd? 
+Dit waren mijn leerdoelen, verwachtingen.
 
-img src= Afbeelding van WhatsApp op 2022-09-23 om 12 15 45](https://user-images.githubusercontent.com/112857932/191940021-39b834fb-3a46-43a3-91e6-ea870d6e690f.jpg)
+<img src="https://user-images.githubusercontent.com/112857932/191940021-39b834fb-3a46-43a3-91e6-ea870d6e690f.jpg" width="20%"> 
 
-
-Nou ik weet nu een beetje hoe ik een website responsive kan maken.
-Ik kan nu samenwerken en feedback geven.
-Ik heb kennis gemaakt met _@keyframes_.
-
+Nou ik heb mijn doelen allemaal bereikt! <br>
+Ik weet nu een beetje hoe ik een website responsive kan maken. <br>
+Ik kan nu samenwerken en feedback geven. <br> 
+Ik heb kennis gemaakt met _@keyframes_ & _@mediaquery_. <br>
 
 ### Conclusie 
 Dit was mijn eerste samenwerking om een website te maken, ik denk wel dat het goed ging ik heb niet veel gedaan in tijdens het maken van website, maar ik heb wel wat geleerd. Ik denk dat het genoeg is voor mijn eerste samenwerking.
